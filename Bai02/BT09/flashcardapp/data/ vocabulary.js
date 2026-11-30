@@ -1,0 +1,41 @@
+
+export const decks = [
+  {
+    id: 1,
+    name: 'Tiếng Anh cơ bản',
+    icon: '📚',
+    description: '10 từ vựng thông dụng',
+    color: '#6366F1',
+    words: [
+      { en: 'Apple', vi: 'Quả táo', example: 'I eat an apple.' },
+      { en: 'Book', vi: 'Quyển sách', example: 'This is my book.' },
+      { en: 'Beautiful', vi: 'Xinh đẹp', example: 'She is beautiful.' },
+      { en: 'Friend', vi: 'Bạn bè', example: 'He is my friend.' },
+      { en: 'School', vi: 'Trường học', example: 'I go to school.' },
+      { en: 'Family', vi: 'Gia đình', example: 'I love my family.' },
+      { en: 'Happy', vi: 'Hạnh phúc', example: 'I am happy.' },
+      { en: 'Water', vi: 'Nước', example: 'I drink water.' },
+      { en: 'Computer', vi: 'Máy tính', example: 'I use a computer.' },
+      { en: 'Knowledge', vi: 'Kiến thức', example: 'Knowledge is important.' },
+    ],
+  },
+  {
+    id: 2,
+    name: 'Giao tiếp hằng ngày',
+    icon: '💬',
+    description: '10 từ vựng giao tiếp',
+    color: '#0EA5E9',
+    words: [
+      { en: 'Hello', vi: 'Xin chào', example: 'Hello, how are you?' },
+      { en: 'Goodbye', vi: 'Tạm biệt', example: 'Goodbye, see you!' },
+      { en: 'Thank you', vi: 'Cảm ơn', example: 'Thank you very much.' },
+      { en: 'Sorry', vi: 'Xin lỗi', example: 'I am sorry.' },
+      { en: 'Please', vi: 'Làm ơn', example: 'Please help me.' },
+      { en: 'Welcome', vi: 'Chào mừng', example: 'Welcome to my home.' },
+      { en: 'Morning', vi: 'Buổi sáng', example: 'Good morning!' },
+      { en: 'Evening', vi: 'Buổi tối', example: 'Good evening!' },
+      { en: 'Wonderful', vi: 'Tuyệt vời', example: 'Have a wonderful day.' },
+      { en: 'Friendship', vi: 'Tình bạn', example: 'Friendship is valuable.' },
+    ],
+  },
+];

@@ -1,167 +1,181 @@
-
 # 🍔 FOOD ORDERING APP
 
-Ứng dụng đặt đồ ăn được xây dựng bằng React Native và Expo.
+## 1. Giới thiệu dự án
 
-Ứng dụng cho phép người dùng xem món ăn, tìm kiếm, lọc danh mục, thêm món vào giỏ hàng, quản lý số lượng và xác nhận đặt hàng.
+**FOOD ORDERING APP** là ứng dụng đặt món ăn được xây dựng bằng React Native và Expo.
 
-## 1. Giới thiệu
+Ứng dụng cho phép người dùng xem danh sách món ăn, tìm kiếm món ăn, lọc theo danh mục, thêm món vào giỏ hàng, thay đổi số lượng và xác nhận đơn hàng.
 
-- Tên ứng dụng: Food Ordering App.
-- Nền tảng: React Native.
-- Công cụ phát triển: Expo Snack / VS Code.
-- Ngôn ngữ lập trình: JavaScript.
-- Giao diện: React Native StyleSheet.
+Giao diện được thiết kế đơn giản, hiện đại, dễ sử dụng và hiển thị bằng tiếng Việt.
 
-## 2. Cấu trúc thư mục
+## 2. Thông tin dự án
+
+| Nội dung | Thông tin |
+|---|---|
+| Tên ứng dụng | FOOD ORDERING APP |
+| Nền tảng | React Native |
+| Môi trường | Expo / Expo Snack |
+| Ngôn ngữ | JavaScript |
+| File chính | App.js |
+| Giao diện | Tiếng Việt |
+| Dữ liệu | Dữ liệu mẫu |
+| Backend | Chưa sử dụng |
+| Cơ sở dữ liệu | Chưa sử dụng |
+
+## 3. Các chức năng chính
+
+### 3.1. Trang chủ
+- Hiển thị danh sách 8 món ăn.
+- Hiển thị hình ảnh, tên món ăn và giá tiền.
+- Tìm kiếm món ăn theo tên.
+- Lọc món ăn theo danh mục.
+
+### 3.2. Danh mục món ăn
+Ứng dụng hỗ trợ các danh mục:
+- Tất cả
+- Cơm
+- Món nước
+- Bánh mì
+- Đồ ăn nhanh
+- Đồ uống
+
+### 3.3. Giỏ hàng
+- Thêm món ăn vào giỏ hàng.
+- Tăng số lượng món ăn.
+- Giảm số lượng món ăn.
+- Xóa từng món ăn khỏi giỏ hàng.
+- Xóa toàn bộ giỏ hàng.
+- Tự động tính tổng số lượng và tổng tiền.
+
+### 3.4. Xác nhận đơn hàng
+- Hiển thị thông tin đơn hàng.
+- Hiển thị tổng tiền cần thanh toán.
+- Xác nhận đặt hàng.
+- Hiển thị thông báo đặt hàng thành công.
+- Hoàn tất đơn hàng và làm trống giỏ hàng.
+
+## 4. Công nghệ sử dụng
+
+- React Native: Xây dựng giao diện ứng dụng.
+- Expo: Chạy và kiểm thử ứng dụng.
+- JavaScript: Xử lý chức năng.
+- useState: Quản lý trạng thái dữ liệu.
+- useMemo: Tối ưu việc tính toán dữ liệu.
+- StyleSheet: Thiết kế giao diện.
+- Image: Hiển thị hình ảnh món ăn.
+- Unsplash: Cung cấp hình ảnh món ăn trực tuyến.
+
+## 5. Cấu trúc thư mục
 
 ```text
-react-native-pretest/
+FOOD ORDERING APP/
+│
+├── assets/
+│   └── Hình ảnh tài nguyên
+│
+├── components/
+│   └── Các thành phần giao diện
+│
+├── evidence/
+│   ├── Kết quả 1.png
+│   ├── Kết quả 2.png
+│   ├── Kết quả 3.png
+│   ├── Kết quả 4.png
+│   └── Kết quả 5.png
 │
 ├── App.js
-├── TRA_LOI.md
+├── index.js
+├── app.json
+├── package.json
 ├── README.md
-│
-└── evidence/
-    ├── KetQua_Luu.png
-    └── KetQua_Xoa.png
+├── TRA_LOI.md
+└── LICENSE
 ```
 
-## 3. Yêu cầu cài đặt
+## 6. Hướng dẫn cài đặt và chạy ứng dụng
 
-Cần chuẩn bị:
+### Cách 1: Chạy bằng Expo Snack
 
-- Node.js.
-- npm.
-- Expo.
-- Visual Studio Code (nếu chạy trên máy tính).
-
-Kiểm tra Node.js và npm:
-
-```bash
-node -v
-npm -v
-```
-
-## 4. Cách chạy ứng dụng bằng Expo Snack
-
-Bước 1: Truy cập:
+Bước 1: Truy cập trang web:
 
 https://snack.expo.dev/
 
-Bước 2: Tạo dự án Expo Snack mới.
+Bước 2: Mở dự án FOOD ORDERING APP.
 
-Bước 3: Mở file App.js.
+Bước 3: Sao chép mã nguồn trong file App.js.
 
-Bước 4: Sao chép toàn bộ mã nguồn trong App.js của dự án và dán vào Expo Snack.
+Bước 4: Dán mã nguồn vào trình soạn thảo Expo Snack.
 
-Bước 5: Chờ ứng dụng tải và hiển thị giao diện.
+Bước 5: Chọn thiết bị Web, Android hoặc iOS để chạy ứng dụng.
 
-Bước 6: Chạy thử các chức năng của ứng dụng.
+### Cách 2: Chạy bằng Expo trên máy tính
 
-Lưu ý: Cần có kết nối Internet để hiển thị hình ảnh món ăn từ URL.
+Yêu cầu:
+- Đã cài đặt Node.js.
+- Đã cài đặt VS Code.
+- Có kết nối Internet.
 
-## 5. Cách chạy ứng dụng trên máy tính bằng VS Code
-
-Bước 1: Mở thư mục dự án bằng VS Code.
-
-Bước 2: Mở Terminal và chạy lệnh:
+Mở Terminal tại thư mục dự án và thực hiện:
 
 ```bash
 npm install
 ```
 
-Bước 3: Cài đặt Expo nếu môi trường chưa có:
-
-```bash
-npm install expo
-```
-
-Bước 4: Khởi chạy dự án:
+Sau đó chạy:
 
 ```bash
 npx expo start
 ```
 
-Bước 5: Quét mã QR bằng ứng dụng Expo Go hoặc mở ứng dụng trên trình duyệt nếu môi trường hỗ trợ.
+Chọn môi trường Web hoặc quét mã QR bằng ứng dụng Expo Go để kiểm tra trên điện thoại.
 
-## 6. Các chức năng của ứng dụng
+**Lưu ý:** Hình ảnh món ăn sử dụng đường dẫn trực tuyến nên cần có kết nối Internet để hiển thị.
 
-### Trang chủ
+## 7. Kết quả thực hiện
+
+Ứng dụng đã xây dựng các chức năng:
 - Hiển thị danh sách món ăn.
-- Hiển thị hình ảnh món ăn.
-- Hiển thị tên, mô tả và giá tiền.
-- Tìm kiếm món ăn.
-- Lọc món ăn theo danh mục.
+- Tìm kiếm và lọc món ăn.
+- Thêm món ăn vào giỏ hàng.
+- Tăng, giảm số lượng món ăn.
+- Xóa món ăn và làm trống giỏ hàng.
+- Tính tổng tiền tự động.
+- Xác nhận và hoàn tất đơn hàng.
 
-### Giỏ hàng
-- Thêm món ăn vào giỏ.
-- Tăng số lượng.
-- Giảm số lượng.
-- Xóa món ăn.
-- Xóa toàn bộ giỏ hàng.
-- Tính tổng số lượng.
-- Tính tổng tiền.
+Ứng dụng sử dụng dữ liệu mẫu, chưa tích hợp máy chủ, cơ sở dữ liệu hoặc thanh toán trực tuyến thực tế.
 
-### Đặt hàng
-- Kiểm tra giỏ hàng.
-- Xác nhận đơn hàng.
-- Hiển thị thông báo đặt hàng thành công.
-- Xóa giỏ hàng sau khi hoàn tất.
+## 8. Hình ảnh minh chứng
 
-## 7. Hướng dẫn kiểm tra
+### Hình 1: Giao diện ứng dụng
 
-1. Mở ứng dụng.
-2. Chọn một món ăn.
-3. Nhấn nút Thêm vào giỏ.
-4. Chọn thêm một số món khác.
-5. Mở Giỏ hàng.
-6. Thử tăng hoặc giảm số lượng.
-7. Kiểm tra tổng tiền.
-8. Nhấn ĐẶT HÀNG NGAY.
-9. Nhấn XÁC NHẬN ĐẶT HÀNG.
-10. Kiểm tra thông báo đặt hàng thành công.
-11. Nhấn HOÀN TẤT.
+![Kết quả 1](./evidence/K%E1%BA%BFt%20qu%E1%BA%A3%201.png)
 
-## 8. Công nghệ và thư viện
+### Hình 2: Danh sách món ăn
 
-Ứng dụng sử dụng các thành phần có sẵn của React Native:
+![Kết quả 2](./evidence/K%E1%BA%BFt%20qu%E1%BA%A3%202.png)
 
-- View
-- Text
-- TextInput
-- ScrollView
-- TouchableOpacity
-- Image
-- SafeAreaView
-- StyleSheet
-- StatusBar
+### Hình 3: Chức năng giỏ hàng
 
-Các React Hooks:
+![Kết quả 3](./evidence/K%E1%BA%BFt%20qu%E1%BA%A3%203.png)
 
-- useState
-- useMemo
+### Hình 4: Chức năng xác nhận đơn hàng
 
-Không yêu cầu cài đặt thư viện giao diện bên ngoài.
+![Kết quả 4](./evidence/K%E1%BA%BFt%20qu%E1%BA%A3%204.png)
 
-## 9. Lưu ý
+### Hình 5: Kết quả hoàn tất đơn hàng
 
-- Hình ảnh món ăn được lấy từ Internet.
-- Dữ liệu món ăn được khai báo trực tiếp trong App.js.
-- Đơn hàng được xử lý ở giao diện, chưa kết nối cơ sở dữ liệu.
-- Chưa tích hợp thanh toán trực tuyến.
+![Kết quả 5](./evidence/K%E1%BA%BFt%20qu%E1%BA%A3%205.png)
 
-## 10. Thông tin bàn giao
+## 9. Kết luận
 
-Repository: react-native-pretest
+Thông qua dự án FOOD ORDERING APP, em đã vận dụng kiến thức React Native và JavaScript để xây dựng một ứng dụng đặt món ăn cơ bản.
 
-Các tệp:
+Qua quá trình thực hiện, em hiểu rõ hơn về cách xây dựng giao diện, quản lý state bằng useState, xử lý sự kiện người dùng, hiển thị danh sách dữ liệu và tính toán tổng tiền trong giỏ hàng.
 
-- App.js: Mã nguồn ứng dụng.
-- TRA_LOI.md: Nội dung trả lời bài thực hành.
-- README.md: Hướng dẫn chạy ứng dụng.
-- evidence/: Ảnh kết quả chạy thử.
+Dự án giúp em củng cố kiến thức lập trình ứng dụng di động và thực hành xây dựng một sản phẩm hoàn chỉnh ở mức cơ bản.
 
-GitHub Repository: Bổ sung link sau khi tạo repository.
+---
 
-Mã commit cuối: Bổ sung sau khi hoàn thành.
+**FOOD ORDERING APP**
+
+*React Native Application – 2026*
